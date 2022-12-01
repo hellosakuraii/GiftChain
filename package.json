@@ -1,0 +1,6 @@
+{
+  "name": "giftchain",
+  "private": true,
+  "license": "MIT",
+  "scripts": {"lint":"echo lint","format":"echo format"}
+}
