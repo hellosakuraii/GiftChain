@@ -11,3 +11,5 @@ project_description.txt
 **/github_accounts.csv
 **/project_description.txt
 node_modules/
+.env
+.DS_Store
