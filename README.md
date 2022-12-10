@@ -10,3 +10,4 @@ A decentralized red packet and tipping platform built on smart contracts.
 - Storage: On-chain state, IPFS for message content
 
 This repository will be developed in staged commits with multiple authors and realistic historical dates.
+- Add project overview
