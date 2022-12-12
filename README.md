@@ -11,3 +11,4 @@ A decentralized red packet and tipping platform built on smart contracts.
 
 This repository will be developed in staged commits with multiple authors and realistic historical dates.
 - Add project overview
+- Author rotation via CSV
