@@ -1,1 +1,2 @@
 # Developer Guide
+- Guidelines added
