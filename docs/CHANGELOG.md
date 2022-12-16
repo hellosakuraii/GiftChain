@@ -1,1 +1,2 @@
 # CHANGELOG
+- Initial scaffolding completed
