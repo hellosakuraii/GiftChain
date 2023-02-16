@@ -1,2 +1,1 @@
-# Architecture\n- Contracts\n- Backend\n- Frontend
-- Multi-chain plan
+# Architecture\n- Smart contracts: RedPacket, Tip\n- Backend: Express indexer\n- Frontend: React DApp
