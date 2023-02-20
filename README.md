@@ -2,6 +2,8 @@
 
 # GiftChain
 
+# GiftChain
+
 A decentralized red packet and tipping platform built on smart contracts.
 
 - Contracts: Solidity (RedPacket, Tip)
