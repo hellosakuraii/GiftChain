@@ -16,3 +16,4 @@ This repository will be developed in staged commits with multiple authors and re
 - Author rotation via CSV
 - Historical dates via env vars
 - Ignore sensitive local files
+- Dev server commands
