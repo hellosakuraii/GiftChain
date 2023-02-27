@@ -17,3 +17,4 @@ This repository will be developed in staged commits with multiple authors and re
 - Historical dates via env vars
 - Ignore sensitive local files
 - Dev server commands
+- Build steps
