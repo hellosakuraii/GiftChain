@@ -18,3 +18,4 @@ This repository will be developed in staged commits with multiple authors and re
 - Ignore sensitive local files
 - Dev server commands
 - Build steps
+- Testing steps
