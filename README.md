@@ -19,3 +19,4 @@ This repository will be developed in staged commits with multiple authors and re
 - Dev server commands
 - Build steps
 - Testing steps
+- Deployment steps
