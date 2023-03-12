@@ -10,3 +10,4 @@ jobs:
           node-version: 18
       - run: npm i -D eslint prettier
       - run: npx eslint . || true
+- Workflow: lint and typecheck
