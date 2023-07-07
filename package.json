@@ -5,7 +5,7 @@
   "scripts": {
     "lint": "eslint .",
     "format": "prettier -w .",
-    "test": "echo \"No tests yet\"",
+    "test": "echo \"Contracts tests via Hardhat\"",
     "build": "echo \"build placeholder\"",
     "backend": "ts-node backend/src/index.ts",
     "dev": "vite",
