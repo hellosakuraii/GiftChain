@@ -1,2 +1,1 @@
-# Performance
-- Node 18 baseline
+- Bundle split plan
