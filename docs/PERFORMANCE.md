@@ -1,1 +1,2 @@
 - Bundle split plan
+- Reduce bundle size via code splitting
