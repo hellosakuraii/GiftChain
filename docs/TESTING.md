@@ -1,3 +1,4 @@
 coverage: placeholder
 - Test plan: unit + integration
 - Backend health test plan
+- RedPacket test scenarios
