@@ -3,3 +3,4 @@ coverage: placeholder
 - Backend health test plan
 - RedPacket test scenarios
 - Tip test scenarios
+- Contract gas measurement plan
