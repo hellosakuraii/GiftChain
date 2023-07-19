@@ -11,3 +11,4 @@ jobs:
       - run: npm i -D eslint prettier
       - run: npx eslint . || true
 - Workflow: lint and typecheck
+- Add lint step in CI
