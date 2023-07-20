@@ -1,3 +1,4 @@
 - Bundle split plan
 - Reduce bundle size via code splitting
 - Performance profiling approach
+- Caching static assets
