@@ -4,3 +4,4 @@ coverage: placeholder
 - RedPacket test scenarios
 - Tip test scenarios
 - Contract gas measurement plan
+- Frontend testing tools
