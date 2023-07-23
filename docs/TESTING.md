@@ -6,3 +6,4 @@ coverage: placeholder
 - Contract gas measurement plan
 - Frontend testing tools
 - Backend testing tools
+- CI status badges plan
