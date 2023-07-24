@@ -7,3 +7,4 @@ coverage: placeholder
 - Frontend testing tools
 - Backend testing tools
 - CI status badges plan
+- Code coverage target 80%
