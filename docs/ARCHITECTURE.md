@@ -2,3 +2,4 @@
 - Tip event semantics
 - Event indexing outline
 - Ethers v5 usage
+- Logging standardization
