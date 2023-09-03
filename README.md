@@ -21,3 +21,4 @@ This repository will be developed in staged commits with multiple authors and re
 - Testing steps
 - Deployment steps
 ## Roadmap\n- Multi-chain support
+- WalletConnect and MetaMask
