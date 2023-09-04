@@ -22,3 +22,4 @@ This repository will be developed in staged commits with multiple authors and re
 - Deployment steps
 ## Roadmap\n- Multi-chain support
 - WalletConnect and MetaMask
+- Anonymous tipping via ZKP
