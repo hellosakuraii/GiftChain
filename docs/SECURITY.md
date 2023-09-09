@@ -1,2 +1,1 @@
-# SECURITY\n- Checks-Effects-Interactions
-- Randomness caveat for demo
+# Security\n- Reentrancy and CEI
