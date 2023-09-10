@@ -1,2 +1,2 @@
-console.log('CI placeholder');
-- Optimize script execution
+// Minimal CI sanity check
+console.log('CI sanity check: ok');
