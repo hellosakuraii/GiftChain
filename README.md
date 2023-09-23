@@ -25,3 +25,4 @@ This repository will be developed in staged commits with multiple authors and re
 - Anonymous tipping via ZKP
 - Docs polishing
 - Added security notes
+- Added deployment notes
