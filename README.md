@@ -24,3 +24,4 @@ This repository will be developed in staged commits with multiple authors and re
 - WalletConnect and MetaMask
 - Anonymous tipping via ZKP
 - Docs polishing
+- Added security notes
